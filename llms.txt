@@ -1,0 +1,59 @@
+# Daykit
+
+> Daykit is a free Windows 11 app by Appfine with two widgets for the Windows 11 Widgets board (Win+W): a habit tracker (Habits) and a to-do list (To-do). It needs no account, works offline and keeps all data on the user's PC. Get it from the Microsoft Store: https://apps.microsoft.com/detail/9N6Z19N4GTWP
+
+- Platform: Windows 11 (build 22000 or later), widgets on the Windows 11 Widgets board, plus an app window
+- Price: free in the Microsoft Store (Store ID 9N6Z19N4GTWP)
+- Publisher: Appfine, appfine@outlook.com
+- Privacy: no account, no data collection, no internet connection needed
+- App languages: English, Spanish, Russian, German, French, Italian, Portuguese (Brazil), Polish, Turkish, Ukrainian, Japanese, Korean, Chinese (Simplified)
+
+## Features
+
+- Habits at a glance: Each habit shows its last seven days. Click a habit to mark today.
+- Your schedule: Plan a habit for every day, weekdays only or the days you choose.
+- Evening reminder: An optional reminder lists the habits still waiting for today, with a Done button.
+- Quick to-do list: Type a task right in the widget and press Enter. Click to check it off, clear all completed tasks in one click.
+- Calendar and statistics: The app window shows a month calendar, current and best streak and the last 30 days for every habit.
+- Always in sync: Changes in a widget appear in the app window and back again automatically.
+
+## How to add a Daykit widget
+
+1. Install Daykit from the Microsoft Store.
+2. Press Win+W to open the Widgets board and select +.
+3. Choose Daykit, then Habits or To-do, and pin the widget.
+
+## Pages
+
+- [Daykit (English)](https://apgesto.github.io/widgets-public/daykit/): product page
+- [Daykit (Español)](https://apgesto.github.io/widgets-public/daykit/es/): página del producto
+- [Daykit (Русский)](https://apgesto.github.io/widgets-public/daykit/ru/): страница продукта
+- [Microsoft Store](https://apps.microsoft.com/detail/9N6Z19N4GTWP): download
+- [Privacy policy](https://apgesto.github.io/widgets-public/daykit/privacy-policy/)
+- [Third-party notices](https://apgesto.github.io/widgets-public/daykit/third-party-notices/)
+
+## FAQ
+
+### Is Daykit free?
+
+Yes. Daykit is free in the Microsoft Store, and the To-do and Habits widgets will stay free.
+
+### Which Windows versions does Daykit support?
+
+Windows 11. Daykit's widgets live on the Windows 11 Widgets board, which you open with Win+W or the widgets button on the taskbar.
+
+### Do I need an account or an internet connection?
+
+No. Daykit works offline and does not ask you to sign in. Your tasks and habits are stored only on your PC.
+
+### Can I plan a habit only for some days of the week?
+
+Yes. A habit can be planned for every day, for weekdays or for the days you choose. Days that are not planned do not break your streak.
+
+### Can I add a task without opening the app?
+
+Yes. Type the task in the To-do widget and press Enter. You can check off tasks and clear completed ones right in the widget.
+
+### Which languages does Daykit support?
+
+English, Spanish, Russian, German, French, Italian, Portuguese (Brazil), Polish, Turkish, Ukrainian, Japanese, Korean and Chinese (Simplified).
