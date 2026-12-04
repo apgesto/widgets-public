@@ -34,6 +34,14 @@
 
 ## FAQ
 
+### How do I add a to-do widget to Windows 11?
+
+Install Daykit from the Microsoft Store, press Win+W to open the Widgets board, select + and choose Daykit, then To-do. The Habits widget is added the same way.
+
+### Is there a habit tracker widget for Windows 11?
+
+Yes. Daykit's Habits widget shows each habit with its last seven days on the Windows 11 Widgets board. Click a habit to mark today.
+
 ### Is Daykit free?
 
 Yes. Daykit is free in the Microsoft Store, and the To-do and Habits widgets will stay free.

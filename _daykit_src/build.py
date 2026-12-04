@@ -17,7 +17,11 @@ SITE = f"{BASE}/daykit/"
 STORE_ID = "9N6Z19N4GTWP"
 STORE = f"https://apps.microsoft.com/detail/{STORE_ID}"
 EMAIL = "appfine@outlook.com"
-UPDATED = "2026-11-29"
+UPDATED = "2026-12-04"
+# Search engine verification tokens (content of the meta tag that Google Search
+# Console or Bing Webmaster Tools gives). Empty: no tag is written.
+GOOGLE_SITE_VERIFICATION = ""
+BING_SITE_VERIFICATION = ""
 
 LANGS = {
     "en": {
@@ -25,11 +29,11 @@ LANGS = {
         "locale": "en_US",
         "hl": "en-US",
         "name": "English",
-        "title": "Daykit: habit tracker and to-do list widgets for Windows 11",
-        "description": "Free habit tracker and to-do list widgets for the Windows 11 Widgets board. Mark today's habits and tasks with Win+W. No account, works offline, data stays on your PC.",
-        "og_title": "Daykit: habit tracker and to-do widgets for Windows 11",
+        "title": "To-do list and habit tracker widgets for Windows 11 | Daykit",
+        "description": "Free to-do widget and habit tracker widget for the Windows 11 Widgets board. Add tasks, check them off and mark today's habits with Win+W. No account, works offline.",
+        "og_title": "Daykit: to-do and habit tracker widgets for Windows 11",
         "skip": "Skip to content",
-        "h1": "Habit tracker and to-do list widgets for Windows 11",
+        "h1": "To-do list and habit tracker widgets for Windows 11",
         "lead": "Daykit puts your daily habits and your to-do list on the Windows 11 Widgets board. Press <kbd>Win</kbd>+<kbd>W</kbd>, mark today's habits, check off a task and get back to work without opening another app.",
         "store_small": "Get it from",
         "store_big": "Microsoft Store",
@@ -47,7 +51,7 @@ LANGS = {
         "todo_foot": "1/4",
         "clear": "Clear completed",
         "feat_h": "Everything for the day, one keypress away",
-        "feat_intro": "Two widgets for the Windows 11 Widgets board and an app window with the same data. Pick small, medium or large size for each widget.",
+        "feat_intro": "A to-do widget for your tasks and a habit tracker widget for the Windows 11 Widgets board, plus an app window with the same data. Pick small, medium or large size for each widget.",
         "features": [
             ("Habits at a glance", "Each habit shows its last seven days. Click a habit to mark today."),
             ("Your schedule", "Plan a habit for every day, weekdays only or the days you choose."),
@@ -77,6 +81,8 @@ LANGS = {
         "privacy_link": "Read the privacy policy",
         "faq_h": "Questions and answers",
         "faq": [
+            ("How do I add a to-do widget to Windows 11?", "Install Daykit from the Microsoft Store, press Win+W to open the Widgets board, select + and choose Daykit, then To-do. The Habits widget is added the same way."),
+            ("Is there a habit tracker widget for Windows 11?", "Yes. Daykit's Habits widget shows each habit with its last seven days on the Windows 11 Widgets board. Click a habit to mark today."),
             ("Is Daykit free?", "Yes. Daykit is free in the Microsoft Store, and the To-do and Habits widgets will stay free."),
             ("Which Windows versions does Daykit support?", "Windows 11. Daykit's widgets live on the Windows 11 Widgets board, which you open with Win+W or the widgets button on the taskbar."),
             ("Do I need an account or an internet connection?", "No. Daykit works offline and does not ask you to sign in. Your tasks and habits are stored only on your PC."),
@@ -95,11 +101,11 @@ LANGS = {
         "locale": "es_ES",
         "hl": "es-ES",
         "name": "Español",
-        "title": "Daykit: widgets de hábitos y lista de tareas para Windows 11",
-        "description": "Widgets gratuitos de seguimiento de hábitos y lista de tareas para el panel de widgets de Windows 11. Marca tus hábitos y tareas con Win+W. Sin cuenta, sin conexión, tus datos se quedan en tu PC.",
-        "og_title": "Daykit: widgets de hábitos y tareas para Windows 11",
+        "title": "Widgets de lista de tareas y hábitos para Windows 11 | Daykit",
+        "description": "Widget de tareas y widget de seguimiento de hábitos gratuitos para el panel de widgets de Windows 11. Marca tus hábitos y tareas con Win+W. Sin cuenta, sin conexión, tus datos se quedan en tu PC.",
+        "og_title": "Daykit: widgets de tareas y hábitos para Windows 11",
         "skip": "Ir al contenido",
-        "h1": "Widgets de hábitos y lista de tareas para Windows 11",
+        "h1": "Widgets de lista de tareas y hábitos para Windows 11",
         "lead": "Daykit lleva tus hábitos diarios y tu lista de tareas al panel de widgets de Windows 11. Pulsa <kbd>Win</kbd>+<kbd>W</kbd>, marca los hábitos de hoy, completa una tarea y vuelve al trabajo sin abrir otra aplicación.",
         "store_small": "Descárgalo en",
         "store_big": "Microsoft Store",
@@ -117,7 +123,7 @@ LANGS = {
         "todo_foot": "1/4",
         "clear": "Borrar completadas",
         "feat_h": "Todo tu día, a una tecla de distancia",
-        "feat_intro": "Dos widgets para el panel de widgets de Windows 11 y una ventana de la aplicación con los mismos datos. Cada widget tiene tamaño pequeño, mediano y grande.",
+        "feat_intro": "Un widget de tareas y un widget de seguimiento de hábitos para el panel de widgets de Windows 11, y una ventana de la aplicación con los mismos datos. Cada widget tiene tamaño pequeño, mediano y grande.",
         "features": [
             ("Hábitos de un vistazo", "Cada hábito muestra sus últimos siete días. Haz clic en un hábito para marcar el día de hoy."),
             ("Tu propio horario", "Planifica un hábito para todos los días, solo para los días laborables o para los días que elijas."),
@@ -147,6 +153,8 @@ LANGS = {
         "privacy_link": "Leer la política de privacidad (en inglés)",
         "faq_h": "Preguntas frecuentes",
         "faq": [
+            ("¿Cómo añado un widget de tareas en Windows 11?", "Instala Daykit desde Microsoft Store, pulsa Win+W para abrir el panel de widgets, selecciona + y elige Daykit y luego Tareas. El widget Hábitos se añade de la misma forma."),
+            ("¿Hay un widget de seguimiento de hábitos para Windows 11?", "Sí. El widget Hábitos de Daykit muestra cada hábito con sus últimos siete días en el panel de widgets de Windows 11. Haz clic en un hábito para marcar el día de hoy."),
             ("¿Daykit es gratis?", "Sí. Daykit es gratis en Microsoft Store, y los widgets Tareas y Hábitos seguirán siendo gratuitos."),
             ("¿Qué versiones de Windows admite Daykit?", "Windows 11. Los widgets de Daykit están en el panel de widgets de Windows 11, que se abre con Win+W o con el botón de widgets de la barra de tareas."),
             ("¿Necesito una cuenta o conexión a internet?", "No. Daykit funciona sin conexión y no pide iniciar sesión. Tus tareas y hábitos se guardan solo en tu PC."),
@@ -165,11 +173,11 @@ LANGS = {
         "locale": "ru_RU",
         "hl": "ru-RU",
         "name": "Русский",
-        "title": "Daykit: виджеты трекера привычек и списка дел для Windows 11",
-        "description": "Бесплатные виджеты трекера привычек и списка дел для доски виджетов Windows 11. Отмечайте привычки и задачи по Win+W. Без учётной записи и интернета, данные хранятся на вашем компьютере.",
-        "og_title": "Daykit: виджеты привычек и задач для Windows 11",
+        "title": "Виджеты списка дел и привычек для Windows 11 | Daykit",
+        "description": "Бесплатный виджет задач и виджет трекера привычек для доски виджетов Windows 11. Отмечайте привычки и задачи по Win+W. Без учётной записи и интернета, данные хранятся на вашем компьютере.",
+        "og_title": "Daykit: виджеты списка дел и привычек для Windows 11",
         "skip": "Перейти к содержанию",
-        "h1": "Виджеты трекера привычек и списка дел для Windows 11",
+        "h1": "Виджеты списка дел и трекера привычек для Windows 11",
         "lead": "Daykit выводит ежедневные привычки и список дел на доску виджетов Windows 11. Нажмите <kbd>Win</kbd>+<kbd>W</kbd>, отметьте сегодняшние привычки и сделанную задачу и возвращайтесь к работе, не открывая другое приложение.",
         "store_small": "Скачать в",
         "store_big": "Microsoft Store",
@@ -187,7 +195,7 @@ LANGS = {
         "todo_foot": "1/4",
         "clear": "Очистить выполненные",
         "feat_h": "Всё на день — по одному нажатию",
-        "feat_intro": "Два виджета для доски виджетов Windows 11 и окно приложения с теми же данными. У каждого виджета есть маленький, средний и большой размер.",
+        "feat_intro": "Виджет задач и виджет трекера привычек для доски виджетов Windows 11 и окно приложения с теми же данными. У каждого виджета есть маленький, средний и большой размер.",
         "features": [
             ("Привычки с первого взгляда", "Для каждой привычки видны последние семь дней. Кликните по привычке, чтобы отметить сегодняшний день."),
             ("Своё расписание", "Привычку можно планировать на каждый день, только на будни или на выбранные дни."),
@@ -217,6 +225,8 @@ LANGS = {
         "privacy_link": "Политика конфиденциальности (на английском)",
         "faq_h": "Вопросы и ответы",
         "faq": [
+            ("Как добавить виджет списка дел в Windows 11?", "Установите Daykit из Microsoft Store, нажмите Win+W, чтобы открыть доску виджетов, выберите «+», затем Daykit и «Задачи». Виджет «Привычки» добавляется так же."),
+            ("Есть ли виджет трекера привычек для Windows 11?", "Да. Виджет «Привычки» в Daykit показывает на доске виджетов Windows 11 каждую привычку и её последние семь дней. Кликните по привычке, чтобы отметить сегодняшний день."),
             ("Daykit бесплатный?", "Да. Daykit бесплатен в Microsoft Store, а виджеты «Задачи» и «Привычки» останутся бесплатными."),
             ("Какие версии Windows поддерживаются?", "Windows 11. Виджеты Daykit находятся на доске виджетов Windows 11, которая открывается по Win+W или кнопкой виджетов на панели задач."),
             ("Нужны ли учётная запись или интернет?", "Нет. Daykit работает без интернета и не просит войти в аккаунт. Задачи и привычки хранятся только на вашем компьютере."),
@@ -242,6 +252,15 @@ STORE_SVG = (
     '<rect x="8" y="17.1" width="4.4" height="4.4" fill="#00a4ef"/><rect x="13.6" y="17.1" width="4.4" height="4.4" fill="#ffb900"/>'
     "</svg>"
 )
+
+
+def verification():
+    tags = ""
+    if GOOGLE_SITE_VERIFICATION:
+        tags += f'\n  <meta name="google-site-verification" content="{esc(GOOGLE_SITE_VERIFICATION)}">'
+    if BING_SITE_VERIFICATION:
+        tags += f'\n  <meta name="msvalidate.01" content="{esc(BING_SITE_VERIFICATION)}">'
+    return tags
 
 
 def url(lang):
@@ -412,7 +431,7 @@ def page(lang):
 {alternates}
   <meta name="theme-color" content="#9a4a1f">
   <meta name="msapplication-TileColor" content="#ef6a4c">
-  <meta name="ms-store-app-id" content="{STORE_ID}">
+  <meta name="ms-store-app-id" content="{STORE_ID}">{verification()}
   <link rel="icon" type="image/png" sizes="32x32" href="{rel}assets/favicon-32.png">
   <link rel="apple-touch-icon" href="{rel}assets/apple-touch-icon.png">
   <link rel="stylesheet" href="{rel}assets/site.css">
